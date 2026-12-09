@@ -11,7 +11,7 @@ def clearTerminal():
     else:
         os.system('clear')
 clearTerminal()
-def typing(text, delay=0.03):
+def typing(text, delay=0.01):
     for char in text:
         sys.stdout.write(char)
         sys.stdout.flush()
@@ -19,7 +19,7 @@ def typing(text, delay=0.03):
     print()
 
 def slowingtext(text):
-    typing(text, delay=0.07)
+    typing(text, delay=0.01)
 
 def pause(seconds = 1.5):
     time.sleep(seconds)
@@ -58,31 +58,33 @@ Reputation = 5
 Investors = 0
 Revenue = 250
 POS_events = [
-    "Popularity increase", 
-    "Revenue increase", 
-    "More investors", 
-    "Less tax"
+    "Popularity increase (+ 2 rep)", 
+    "Revenue increase (+ 25 Revenue)", 
+    "More investors (+4 investors)", 
+    "Less tax (- .03 tax)"
 ]
 
 NUE_events = [
-    "No popularity change", 
-    "No revenue change", 
-    "Same amount of investors", 
-    "Same tax"
+    "No Popularity increase (+ 0 rep)", 
+    "No Renvenue increase (+ 0 Revenue)", 
+    "Same amount of investors (+0 investors)", 
+    "Same tax (-0 tax)"
 ]
 
 NEG_events = [
-    "Lost popularity", 
+    "Lost popularity ()", 
     "Revenue decrease", 
     "Lost investors", 
     "More tax"
 ]
 
 SPEC_events = [
-    "Collaboration with another company", 
-    "Got into controversy", 
+    "Collaboration with another company (+15%, revenue)", 
+    "Got into controversy (-3 reputation)", 
     "Spider found in server room (we aint going in there)",
-    "Taco tusday!"
+    "Taco tusday! (+5 motivation :>)",
+    "Became an internet legend (+999 aura and +6 reputation)",
+    "Employees went on strike (-15%, revenue and -3 reputation)",
 ]
 
 Events = {
@@ -107,7 +109,10 @@ slowingtext("Welcome sir! You are the new CEO of Generic.CO, and we \n"
 "or negative effects depending on your performancing during the week")
 slowingtext("<-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•-•>")
 print()
-
+slowingtext("-◈-◈-◈-◈-◈-◈-◈ START ◈-◈-◈-◈-◈-◈-◈-")
+slowingtext("Info:")
+slowingtext(f" Weeks left: {weeks_left}")
+slowingtext(f" Current tax: {Tax}")
 # Player options
 '''
 day = 5
@@ -116,8 +121,27 @@ while day != 0:
 '''
 
 # outcomes
-
-
+slowingtext("The day drawls on as everyone works in the office. The people are okay but never the less work on and on. \n The taxes are alright, the managers are trying to make schedules and the company runs smoothly with the workers. \n Opportunities can be presented at any moment.")
+choice = input("Enter an option: A - Boss is NOT verity (-200 revenue, +.9 tax -2 investors) B - The workplace has a party (+160 revenue, -.7 tax, +4 investors) ")
+if choice == "A":
+    slowingtext("The boss gives you MORE work?! You get handed a lot of documents to fill out.")
+    Revenue -= 200
+    Tax += .9 
+    Investors += 2
+    weeks_left -= 1
+    slowingtext("Info:")
+    slowingtext(f"Revenue: {Revenue}")
+    slowingtext(f"Reputation: {Reputation}")
+    slowingtext(f"Investors: {Investors}")
+    slowingtext(f" Weeks left: {weeks_left}")
+    slowingtext(f" Current tax: {Tax}")
+if choice == "B":
+    slowingtext("The workplace throws a party! Everyone enjoys the party!")
+    Revenue+= 160
+    Tax-= .7
+    Investors+= 4
+    weeks_left -= 1
+    slowingtext("there is a snow storm happening in albania and some workers aren't able to come to fight a lion in the streets and there are also many sea animals swimming on the buildings and they are the ones that make a tsunami with their face and a golden doodle dog is flying in the sky like superman, the country is going to the grocery store to buy stuff from the grocery store, and one lady is buying a steak and it is the wrong steak so timmy the bagger asks 'your going to have to find out what the price of the steak is.' now during that moment sebastian maniscalco is in the line of the grocery store and he was helping the other people because at 3am, he memorizes the stuff people buy , meaning that he is there the whole night until it becomes 12pm so he gets slapped in the neck by a kid and the parents are right across from him and the parents start laughing at him and it was so insane because if he did that as a kid in a resturant he would be removed from the resturant, he would have a talking to outside and would return to the table a brand new kid. One time My brother was doing a stand-up comedy show and my father heard that and he didn't say you know im proud of you or im so happy for you, he said where are these people gonna park? and he went to the show and then, after the show we went to baskin robbins for a scoop, got behind a woman that's got a sample, she's like 'excuse me hi, can I try the vanilla?' vanilla? where the heck have you been? Isn't anybody embarrassed anymore? is there any embarrasment? I mean one time me and my brother went to vegas, and we rented out a room and we went back outside and we saw this group of people okay, one guy brought an igloo cooler and a 'George Foreman Grill,' what are you gonna do, grill chicken in the room? and vegas used a pretty nice place back in the day, I mean Frank Sinatra used to come wearing a tuxedo, cuff links, and you brought chicken thighs? aren't you embarrassed ")
 # events
 
 

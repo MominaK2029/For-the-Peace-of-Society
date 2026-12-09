@@ -96,10 +96,10 @@ spec_event = random.choice(SPEC_events)
 
 slowingtext1("------------------------------------------------\n")
 slowingtext1("                                              \n")
-slowingtext1(f"       A: {pos_event}                        \n")
+slowingtext1(f"       A: Invest in tech for office (+ 2 rep)     \n")
 slowingtext1("                                              \n")
 slowingtext1("                                              \n")
-slowingtext1(f"       A:  {neg_event}                       \n")
+slowingtext1(f"       B:  Continue your normal work (+ 0 rep) \n")
 slowingtext1("                                              \n")
 slowingtext1("                                              \n")
 slowingtext1(f"       A:   {nue_event}                      \n")
@@ -143,3 +143,7 @@ if Money > 500:
             slowingtext("The office is happy, everyone is working hard and making good money. The taxes \n" "are beginning to become nothing. Everyone is happy to have you as their CFO. What a good week.\n" "Society is stable and peaceful.")
         slowingtext("The office is working moderately. The taxes are keeping everyone on a livable wage. But if something happens, they hope you can help them. Society is peaceful.")
     slowingtext("The office is bland and colorless. Everyone just comes to work and leaves. No one is happy and everything they do is the bare minimum. What is wrong? Everyone makes good money but is anyone really happy. Society is stable.") 
+
+
+
+# Mass hierarchy, Layoff, fire, infestations, upgrades, strike, Hacking, leaked info, broken materials, pet day, Holiday, sick people, snow storm, flood, 
