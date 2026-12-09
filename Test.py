@@ -30,21 +30,21 @@ Reputation = 5
 Investors = 0
 Revenue = 250
 POS_events = [
-    "Popularity increase", 
-    "Revenue increase", 
-    "More investors", 
-    "Less tax"
+    "Popularity increase (+ 2 rep)", 
+    "Revenue increase (+ 25 Revenue)", 
+    "More investors (+4 investors)", 
+    "Less tax (- .03 tax)"
 ]
 
 NUE_events = [
-    "No popularity change", 
-    "No revenue change", 
-    "Same amount of investors", 
-    "Same tax"
+    "No Popularity increase (+ 0 rep)", 
+    "No Renvenue increase (+ 0 Revenue)", 
+    "Same amount of investors (+0 investors)", 
+    "Same tax (-0 tax)"
 ]
 
 NEG_events = [
-    "Lost popularity", 
+    "Lost popularity ()", 
     "Revenue decrease", 
     "Lost investors", 
     "More tax"
@@ -92,50 +92,47 @@ slowingtext("The day drawls on as everyone works in the office. The people are o
 pos_event = random.choice(POS_events)
 neg_event = random.choice(NEG_events)
 nue_event = random.choice(NUE_events)
+spec_event = random.choice(SPEC_events)
 
 slowingtext1("------------------------------------------------\n")
-slowingtext1("  |                                             |\n")
-slowingtext1(f" |       A:", (pos_event),                    "|\n")
-slowingtext1("  |                                             |\n")
-slowingtext1("  |                                             |\n")
-slowingtext1(f" |       A:", (neg_event),                    "|\n")
-slowingtext1("  |                                             |\n")
-slowingtext1("  |                                             |\n")
-slowingtext1(f" |       A:", (nue_event),                    "|\n")
-slowingtext1("  |                                             |\n")
+slowingtext1("                                              \n")
+slowingtext1(f"       A: {pos_event}                        \n")
+slowingtext1("                                              \n")
+slowingtext1("                                              \n")
+slowingtext1(f"       A:  {neg_event}                       \n")
+slowingtext1("                                              \n")
+slowingtext1("                                              \n")
+slowingtext1(f"       A:   {nue_event}                      \n")
+slowingtext1("                                              \n")
 slowingtext1("------------------------------------------------\n")
 
-# slowingtext("After Text")
+# # slowingtext("After Text")
 
-# slowingtext("Day Text")
+# # # slowingtext("Day Text")
 slowingtext1("------------------------------------------------\n")
-slowingtext1("  |                                             |\n")
-slowingtext1(f" |       A:", (pos_event),                    "|\n")
-slowingtext1("  |                                             |\n")
-slowingtext1("  |                                             |\n")
-slowingtext1(f" |       A:", (neg_event),                    "|\n")
-slowingtext1("  |                                             |\n")
-slowingtext1("  |                                             |\n")
-slowingtext1(f" |       A:", (nue_event),                    "|\n")
-slowingtext1("  |                                             |\n")
-slowingtext1("  |                                             |\n")
+slowingtext1("                                              \n")
+slowingtext1(f"       A: {pos_event}                        \n")
+slowingtext1("                                              \n")
+slowingtext1("                                              \n")
+slowingtext1(f"       A:  {neg_event}                       \n")
+slowingtext1("                                              \n")
+slowingtext1("                                              \n")
+slowingtext1(f"       A:   {nue_event}                      \n")
+slowingtext1("                                              \n")
 slowingtext1("------------------------------------------------\n")
 
 
-# slowingtext("After Text")
+# # slowingtext("After Text")
 
-# slowingtext("Day Text")
+# # slowingtext("Day Text")
 slowingtext1("------------------------------------------------\n")
-slowingtext1("  |                                             |\n")
-slowingtext1(f"|       A:", (random.choice(POS_events)),    "|\n")
-slowingtext1(" |                                             |\n")
-slowingtext1(" |                                             |\n")
-slowingtext1(f"|       B:", (random.choice(NEG_events)),    "|\n")
-slowingtext1(" |                                             |\n")
-slowingtext1(" |                                             |\n")
-slowingtext1(f"|      C:", (random.choice(NUE_events)),     "|\n")
-slowingtext1(" |                                             |\n")
-slowingtext1(" |                                             |\n")
+slowingtext1("                                              \n")
+slowingtext1(f"       A: {spec_event}                       \n")
+slowingtext1("                                              \n")
+slowingtext1("                                              \n")
+slowingtext1("                                              \n")
+slowingtext1("                                              \n")
+slowingtext1("                                              \n")
 slowingtext1("------------------------------------------------\n")
 
 # slowingtext("After text")
