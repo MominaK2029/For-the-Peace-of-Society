@@ -89,6 +89,7 @@ slowingtext(f" Current tax: {Tax}")
 
 slowingtext("The day drawls on as everyone works in the office. The people are okay but never the less work on and on. \n The taxes are alright, the managers are trying to make schedules and the company runs smoothly with the workers. \n Opportunities can be presented at any moment.")
 
+choice = input("What will you do? (A/B/C): ")
 
 slowingtext1("------------------------------------------------\n")
 slowingtext1("                                              \n")
@@ -103,6 +104,8 @@ slowingtext1("                                              \n")
 slowingtext1("------------------------------------------------\n")
 
 # # slowingtext("After Text")
+if choice == "A":
+    slowingtext("")
 
 # # # slowingtext("Day Text")
 slowingtext1("------------------------------------------------\n")
